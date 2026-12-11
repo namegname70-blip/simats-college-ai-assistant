@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIMATS College AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+
+        <header class="chat-header">
+            <div class="avatar">S</div>
+            <div>
+                <h2>SIMATS AI Assistant</h2>
+                <p>Online • College Support</p>
+            </div>
+        </header>
+
+        <main id="chat-box" class="chat-box">
+            <div class="message bot-message">
+                Hello! Welcome to SIMATS College AI Assistant.
+                How can I help you today?
+            </div>
+        </main>
+
+        <form id="chat-form" class="chat-input">
+            <input
+                type="text"
+                id="question"
+                placeholder="Ask anything about SIMATS..."
+                autocomplete="off"
+                required
+            >
+            <button type="submit" id="send-button">Send</button>
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

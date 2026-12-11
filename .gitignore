@@ -1,0 +1,8 @@
+﻿.env
+*.env
+backend/.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+backend/knowledge_base/chroma_db/
